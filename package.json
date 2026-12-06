@@ -65,7 +65,8 @@
       "title": "${productName} ${version}",
       "artifactName": "${productName}-${version}-${arch}.${ext}"
     },
-    "afterPack": "build/after-pack.cjs"
+    "afterPack": "build/after-pack.cjs",
+    "publish": null
   },
   "dependencies": {
     "blurhash": "^2.0.5",
