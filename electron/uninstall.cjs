@@ -19,10 +19,9 @@ function macInfo() {
   // .../Manubrium.app/Contents/MacOS/Manubrium -> .../Manubrium.app
   const bundle = path.resolve(process.execPath, '..', '..', '..');
   const lib = path.join(os.homedir(), 'Library');
-  const id = 'app.lumen.jellyfin'; // appId (kept from the original name so updates replace in place)
+  const id = 'app.manubrium.jellyfin'; // appId from package.json
   const data = [
     app.getPath('userData'), // ~/Library/Application Support/Manubrium
-    path.join(lib, 'Application Support', 'Lumen'),
     path.join(lib, 'Caches', app.getName()),
     path.join(lib, 'Caches', id),
     path.join(lib, 'Caches', `${id}.ShipIt`),

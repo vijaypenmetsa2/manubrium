@@ -92,15 +92,6 @@ ipcMain.handle('uninstall', () => {
 });
 
 app.whenReady().then(() => {
-  // One-time cleanup: the app used to be called "Lumen"; remove its old data folder.
-  try {
-    const old = path.join(app.getPath('appData'), 'Lumen');
-    if (old.toLowerCase() !== app.getPath('userData').toLowerCase() && require('fs').existsSync(old)) {
-      require('fs').rmSync(old, { recursive: true, force: true });
-    }
-  } catch {
-    /* ignore */
-  }
   protocol.handle('manubrium-stream', (req) => streamCache.handle(req));
   createWindow();
 });
