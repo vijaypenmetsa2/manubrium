@@ -33,3 +33,7 @@ decoder, the player switches to a transcode at the same position on its own.
 
 `Space`/`K` play/pause · `←`/`→` ±10s (Shift ±30s) · `↑`/`↓` volume · `F` fullscreen · `M` mute ·
 `N` next episode · `I` stats · `0–9` jump to that tenth of the video · `Esc` back
+
+## License
+
+[GPL-3.0](LICENSE)

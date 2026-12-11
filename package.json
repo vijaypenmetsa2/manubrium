@@ -84,5 +84,6 @@
     "wait-on": "^9.5.1"
   },
   "type": "module",
-  "author": "Manubrium"
+  "author": "Manubrium",
+  "license": "GPL-3.0-only"
 }
